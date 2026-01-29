@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map - Travel in Sri Lanka</title>
+    <meta name="description" content="Tourist places map of Sri Lanka. Find your way around the island.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">Travel<span>SL</span></a>
+        <div class="menu-toggle hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="map.html" class="active">Map</a></li>
+            <li><a href="hotels.html">Hotels</a></li>
+            <li><a href="foods.html">Foods</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header" style="padding-top: 8rem; text-align: center;">
+        <h1 class="section-title">Explore the Island</h1>
+        <p>Navigate your way through the top tourist destinations.</p>
+    </section>
+
+    <section class="map-section" style="padding: 0 5% 5rem;">
+        <div class="card" style="padding: 1rem; height: 500px;">
+            <!-- Embed Google Map of Sri Lanka -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15829.800000000001!2d80.636696!3d7.873054!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2593cf65a1e9d%3A0xe13da4b400e2d38c!2sSri%20Lanka!5e0!3m2!1sen!2slk!4v1645000000000!5m2!1sen!2slk"
+                width="100%" height="100%" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="grid" style="margin-top: 3rem;">
+            <div class="card">
+                <div class="card-content">
+                    <h3>Distance Guide</h3>
+                    <ul style="padding-left: 1rem; margin-top: 0.5rem;">
+                        <li>Colombo to Kandy: ~115 km (3-4 hrs)</li>
+                        <li>Kandy to Ella: ~140 km (2.5-3 hrs by train)</li>
+                        <li>Colombo to Galle: ~120 km (1.5-2 hrs by highway)</li>
+                        <li>Colombo to Sigiriya: ~175 km (4-5 hrs)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Transport Tips</h3>
+                    <p>The train journey from Kandy to Ella is considered one of the most scenic in the world. Highways
+                        are the fastest way to travel between major cities like Colombo and Matara.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>&copy; 2026 Travel in Sri Lanka. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
